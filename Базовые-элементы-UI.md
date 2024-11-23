@@ -59,4 +59,4 @@ to do
 ### Методы:
 | Сигнатура | Описание |
 |-----------|----------|
-| SetValueWithoutEvent(float newValue) | |
+| void SetValueWithoutEvent(float newValue) | |
