@@ -6,7 +6,9 @@ parent: [Range](#range)
 
 Представляет собой стандартный слайдер, горизонтальную полосу с ползунком.<br/>
 Пример: Ползунок воспроизведения в музыкальном проигрывателе.<br/>
-Примечание: Самые вкусные
+<br/>
+Примечание: Самые интересные свойства лежат в [Range](#range)
+
 ### Скриншот:
 to do
 
@@ -29,5 +31,6 @@ to do
 | GrabberStyleBoxOverride    | [StyleBox](#stylebox)? | |
 
 ### Методы:
-* `void SetValueWithoutEvent(float newValue);`
-* `float GetAsRatio();` inherited from [Range](#range)
+| Сигнатура | Описание |
+|-----------|----------|
+| SetValueWithoutEvent(float newValue) | |
